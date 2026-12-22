@@ -1,0 +1,26 @@
+
+
+### TestUnary
+< {%
+    const hash = crypto.sha1().updateWithText((Math.random() + 1).toString(36).substring(16), 'utf8')
+    request.variables.set("hash", hash)
+%}
+GRPC {{host}}:{{port}}/api.TextService/TestUnary
+X-Request-ID: {{hash}}
+
+{
+  "content": "HTTP Client with gRPC with Unary"
+}
+
+
+### TestStream
+< {%
+    const hash = crypto.sha1().updateWithText((Math.random() + 1).toString(36).substring(16), 'utf8')
+    request.variables.set("hash", hash)
+%}
+GRPC {{host}}:{{port}}/api.TextService/TestStream
+X-Request-ID: {{hash}}
+
+{
+  "content": "HTTP Client with gRPC with Stream0"
+}

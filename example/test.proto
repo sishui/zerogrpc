@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package api;
+
+message TextMessage {
+  string content = 1;
+}
+
+service TextService {
+  rpc TestUnary(TextMessage) returns (TextMessage) {}
+  rpc TestStream(stream TextMessage) returns (stream TextMessage) {}
+}
