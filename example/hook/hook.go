@@ -3,8 +3,7 @@ package hook
 
 import (
 	"github.com/rs/zerolog"
-
-	"github/sishui/zerogrpc"
+	"github.com/sishui/zerogrpc"
 )
 
 type XRequestIDHook struct {

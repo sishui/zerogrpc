@@ -1,4 +1,4 @@
-module github/sishui/zerogrpc/example
+module github.com/sishui/zerogrpc/example
 
 go 1.24.0
 
@@ -6,9 +6,9 @@ require (
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.1.0
 	github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10
 	github.com/rs/zerolog v1.35.1
+	github.com/sishui/zerogrpc v0.0.0-00010101000000-000000000000
 	google.golang.org/grpc v1.79.3
 	google.golang.org/protobuf v1.36.10
-	github/sishui/zerogrpc v0.0.0-00010101000000-000000000000
 )
 
 require (
@@ -20,4 +20,4 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20251202230838-ff82c1b0f217 // indirect
 )
 
-replace github/sishui/zerogrpc => ../
+replace github.com/sishui/zerogrpc => ../

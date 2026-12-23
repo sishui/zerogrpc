@@ -1,4 +1,4 @@
-module github/sishui/zerogrpc
+module github.com/sishui/zerogrpc
 
 go 1.24.0
 

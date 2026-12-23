@@ -15,9 +15,9 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/grpclog"
 
-	"github/sishui/zerogrpc"
-	"github/sishui/zerogrpc/example/api"
-	"github/sishui/zerogrpc/example/hook"
+	"github.com/sishui/zerogrpc"
+	"github.com/sishui/zerogrpc/example/api"
+	"github.com/sishui/zerogrpc/example/hook"
 )
 
 const (

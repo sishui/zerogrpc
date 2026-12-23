@@ -6,7 +6,7 @@ managed:
       module: buf.build/googleapis/googleapis
   override:
     - file_option: go_package_prefix
-      value: github/sishui/zerogrpc/example/api
+      value: github.com/sishui/zerogrpc/example/api
 plugins:
   - remote: buf.build/protocolbuffers/go
     out: api

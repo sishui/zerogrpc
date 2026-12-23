@@ -15,9 +15,9 @@ import (
 	"google.golang.org/grpc/grpclog"
 	"google.golang.org/grpc/status"
 
-	"github/sishui/zerogrpc"
-	"github/sishui/zerogrpc/example/api"
-	"github/sishui/zerogrpc/example/hook"
+	"github.com/sishui/zerogrpc"
+	"github.com/sishui/zerogrpc/example/api"
+	"github.com/sishui/zerogrpc/example/hook"
 )
 
 const (

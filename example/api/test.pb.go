@@ -76,8 +76,8 @@ const file_test_proto_rawDesc = "" +
 	"\vTextService\x121\n" +
 	"\tTestUnary\x12\x10.api.TextMessage\x1a\x10.api.TextMessage\"\x00\x126\n" +
 	"\n" +
-	"TestStream\x12\x10.api.TextMessage\x1a\x10.api.TextMessage\"\x00(\x010\x01Bd\n" +
-	"\acom.apiB\tTestProtoP\x01Z\"github/sishui/zerogrpc/example/api\xa2\x02\x03AXX\xaa\x02\x03Api\xca\x02\x03Api\xe2\x02\x0fApi\\GPBMetadata\xea\x02\x03Apib\x06proto3"
+	"TestStream\x12\x10.api.TextMessage\x1a\x10.api.TextMessage\"\x00(\x010\x01Bh\n" +
+	"\acom.apiB\tTestProtoP\x01Z&github.com/sishui/zerogrpc/example/api\xa2\x02\x03AXX\xaa\x02\x03Api\xca\x02\x03Api\xe2\x02\x0fApi\\GPBMetadata\xea\x02\x03Apib\x06proto3"
 
 var (
 	file_test_proto_rawDescOnce sync.Once
